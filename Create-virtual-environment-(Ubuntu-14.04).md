@@ -26,6 +26,6 @@ Install psycopg2
 
     pip install psycopg2
 
-Install ckeditor
+Install CKEditor
 
     pip install django-ckeditor-updated
