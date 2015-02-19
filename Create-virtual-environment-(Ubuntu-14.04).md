@@ -30,6 +30,10 @@ Install psycopg2
 
     pip install psycopg2
 
+Install BeutifulSoup4
+
+    pip install beautifulsoup4
+
 Install CKEditor
 
     pip install django-ckeditor-updated
