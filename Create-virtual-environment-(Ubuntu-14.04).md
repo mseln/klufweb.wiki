@@ -18,3 +18,5 @@ http://askubuntu.com/questions/488529/pyvenv-3-4-error-returned-non-zero-exit-st
     deactivate
     source ./myvenv/bin/activate
 
+Install django
+    pip install django
