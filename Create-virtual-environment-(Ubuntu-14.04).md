@@ -14,7 +14,7 @@ wget https://pypi.python.org/packages/source/p/pip/pip-1.5.6.tar.gz
 tar -vzxf pip-1.5.6.tar.gz
 cd pip-1.5.6
 python setup.py install
-`cd ..`
-`deactivate`
-`source ./myvenv/bin/activate`
+cd ..
+deactivate
+source ./myvenv/bin/activat
 
