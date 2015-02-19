@@ -3,18 +3,18 @@ To be able to run this site you will need the right python libraries installed, 
 Setup virtual environment:
 http://askubuntu.com/questions/488529/pyvenv-3-4-error-returned-non-zero-exit-status-1
 
-pyvenv-3.4 --without-pip myvenv
-source ./myvenv/bin/activate
-wget https://pypi.python.org/packages/source/s/setuptools/setuptools-3.4.4.tar.gz
-tar -vzxf setuptools-3.4.4.tar.gz
-cd setuptools-3.4.4
-python setup.py install
-cd ..
-wget https://pypi.python.org/packages/source/p/pip/pip-1.5.6.tar.gz
-tar -vzxf pip-1.5.6.tar.gz
-cd pip-1.5.6
-python setup.py install
-cd ..
-deactivate
-source ./myvenv/bin/activate
+`pyvenv-3.4 --without-pip myvenv`
+`source ./myvenv/bin/activate`
+`wget https://pypi.python.org/packages/source/s/setuptools/setuptools-3.4.4.tar.gz`
+`tar -vzxf setuptools-3.4.4.tar.gz`
+`cd setuptools-3.4.4`
+`python setup.py install`
+`cd ..`
+`wget https://pypi.python.org/packages/source/p/pip/pip-1.5.6.tar.gz`
+`tar -vzxf pip-1.5.6.tar.gz`
+`cd pip-1.5.6`
+`python setup.py install`
+`cd ..`
+`deactivate`
+`source ./myvenv/bin/activate`
 
