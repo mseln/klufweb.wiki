@@ -20,3 +20,4 @@ http://askubuntu.com/questions/488529/pyvenv-3-4-error-returned-non-zero-exit-st
 
 Install django
     pip install django
+
