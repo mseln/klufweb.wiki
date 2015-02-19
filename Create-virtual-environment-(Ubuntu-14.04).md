@@ -5,7 +5,7 @@ _Special solution for Ubuntu 14.04, because pip for virtual environment is broke
 http://askubuntu.com/questions/488529/pyvenv-3-4-error-returned-non-zero-exit-status-1
 
     pyvenv-3.4 --without-pip myvenv
-    source ./myvenv/bin/activate
+    source ./klufvenv/bin/activate
     wget https://pypi.python.org/packages/source/s/setuptools/setuptools-3.4.4.tar.gz
     tar -vzxf setuptools-3.4.4.tar.gz
     cd setuptools-3.4.4
@@ -17,7 +17,10 @@ http://askubuntu.com/questions/488529/pyvenv-3-4-error-returned-non-zero-exit-st
     python setup.py install
     cd ..
     deactivate
-    source ./myvenv/bin/activate
+
+Activate environment
+
+    source ./klufvenv/bin/activate
 
 Install Django
 
