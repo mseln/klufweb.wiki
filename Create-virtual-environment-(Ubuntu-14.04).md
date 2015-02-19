@@ -18,7 +18,14 @@ http://askubuntu.com/questions/488529/pyvenv-3-4-error-returned-non-zero-exit-st
     deactivate
     source ./myvenv/bin/activate
 
-Install django
+Install Django
 
     pip install django
 
+Install psycopg2
+
+    pip install psycopg2
+
+Install ckeditor
+
+    pip install django-ckeditor-updated
