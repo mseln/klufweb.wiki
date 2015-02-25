@@ -37,9 +37,3 @@ Install BeutifulSoup4
 Install CKEditor
 
     pip install django-ckeditor-updated
-
-Now you should be all set, go into the folder containing manage.py and run
-
-    python manage.py runserver
-
-to see if everything works.
