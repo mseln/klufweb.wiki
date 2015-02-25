@@ -4,7 +4,7 @@ Setup virtual environment:
 _Special solution for Ubuntu 14.04, because pip for virtual environment is broken in 14.04._
 http://askubuntu.com/questions/488529/pyvenv-3-4-error-returned-non-zero-exit-status-1
 
-    pyvenv-3.4 --without-pip myvenv
+    pyvenv-3.4 --without-pip klufvenv
     source ./klufvenv/bin/activate
     wget https://pypi.python.org/packages/source/s/setuptools/setuptools-3.4.4.tar.gz
     tar -vzxf setuptools-3.4.4.tar.gz
