@@ -30,8 +30,10 @@ Install psycopg2
 
     pip install psycopg2
 
-or
+or, if it does not work,
+
     sudo apt-get install python-psycopg2
+
 
 Install BeutifulSoup4
 
