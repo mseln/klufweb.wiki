@@ -42,3 +42,7 @@ Install BeutifulSoup4
 Install CKEditor
 
     pip install django-ckeditor-updated
+
+Install pillow
+
+    pip install pillow
