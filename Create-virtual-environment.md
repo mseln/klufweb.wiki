@@ -24,22 +24,10 @@ Activate environment
 
     source ./klufvenv/bin/activate
 
-Install Django
+Install Django, psycopg2, BeutifulSoup4, CKEditor and Pillow.
 
     pip install django
-
-Install psycopg2
-
     pip install psycopg2
-
-Install BeutifulSoup4
-
     pip install beautifulsoup4
-
-Install CKEditor
-
     pip install django-ckeditor-updated
-
-Install pillow
-
     pip install pillow
