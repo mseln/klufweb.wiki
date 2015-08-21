@@ -1,6 +1,6 @@
 To be able to run this site you will need the right python libraries installed, the easiest way to do so is to use a virtual environment.
 
-**NOTE:** It is not possible to reallocate the virtual environment after you have initialized it. So make sure to install it somewhere you don't need to move it. I have mine installed in `~/.venvs`. I use the dot before so I don't need to see my virtual environments folder in my home folder.
+**NOTE:** It is not possible to reallocate the virtual environment after you have initialized it. So make sure to install it somewhere you don't need to move it. I have mine installed in `~/.venvs`. I use the dot before so I don't need to see my virtual environments folder in my home folder. To install it there simply `mv` to `~/.venvs`.
 
 Setup virtual environment:
 _Special solution for Ubuntu 14.04, because pip for virtual environment is broken in 14.04._
